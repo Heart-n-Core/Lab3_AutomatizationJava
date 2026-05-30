@@ -1,0 +1,10 @@
+java
+computer
+hangman
+developer
+keyboard
+internet
+algorithm
+variable
+object
+inheritance
